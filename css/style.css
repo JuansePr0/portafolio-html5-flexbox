@@ -117,7 +117,6 @@ main {
     padding: 40px 20px;
 }
 
-
 /* ------------------------------------------------------------
    3.1 IMAGEN DE PERFIL
    ------------------------------------------------------------ */
@@ -145,7 +144,6 @@ main {
     margin: 0 auto 20px;
 }
 
-
 /* ------------------------------------------------------------
    4. SECCIONES
    ------------------------------------------------------------ */
@@ -170,6 +168,17 @@ section h2 {
     font-size: 2rem;
 }
 
+/* ------------------------------------------------------------
+   4.1 INICIO (HERO)
+   ------------------------------------------------------------ */
+
+#inicio {
+    text-align: center;
+}
+
+#inicio h2 {
+    font-size: 2.2rem;
+}
 
 /* ------------------------------------------------------------
    5. HABILIDADES
@@ -206,7 +215,6 @@ section h2 {
     border-radius: 8px;
 }
 
-
 /*
     Imágenes de los proyectos.
     Se utiliza un tamaño menor para que las capturas
@@ -221,7 +229,6 @@ section h2 {
     margin: 0 auto 15px;
     border-radius: 6px;
 }
-
 
 /* ------------------------------------------------------------
    6. PROYECTOS
@@ -278,7 +285,6 @@ form {
     max-width: 700px;
 }
 
-
 /*
     Cada grupo contiene un label y su respectivo campo.
 */
@@ -302,7 +308,6 @@ textarea {
     border: 1px solid #aaa;
     border-radius: 5px;
 }
-
 
 /*
     El estado :focus ayuda a identificar visualmente
